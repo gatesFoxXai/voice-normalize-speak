@@ -1,0 +1,6 @@
+# 核心功能無強制依賴 (純標準庫 + Windows 內建 SAPI)
+# 以下為「可選」進階功能:
+
+# 語音輸入 (speech_normalize.py --listen 模式) 需要:
+# speech_recognition>=3.10
+# PyAudio>=0.2.13
